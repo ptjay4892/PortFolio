@@ -1,0 +1,244 @@
+/* Responsive */
+/* Base responsive helpers will be added at the end of file with media queries */
+
+@font-face { 
+    font-family: 'Hi';
+    src: url("IBM_Plex_Mono/IBMPlexMono-Bold.ttf") format('truetype');
+}
+body{
+    font-family: 'Hi'; 
+    margin: 0;
+    border: 0;
+    line-height: 1.5;
+}
+.ico{
+    border: 0;
+    border-radius: 50%;
+}
+.top{
+    background-image: url("money.gif");
+   /* padding: 8px 16px; */
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+.menu-toggle{
+    display: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 24px;
+    border: 2px solid #ffffff22;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+.top-2{
+    margin: 0;
+    margin-right: 150px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    gap: 16px;
+}
+.name{ 
+    text-decoration: none;
+    font-size: 25px;
+    color:#ffffff;
+    margin: 0;
+    border: 0;
+    transition: transform .15s ease, color .15s ease;
+}
+
+.name:hover{
+    color:#ffaa00;
+    transform: scale(1.1);
+}
+.name-5{
+   /* margin: 0 50px; */
+    margin-left:  280px; 
+
+    height: 56px;
+    max-width: 100%;
+}
+.name-6{
+    margin-right: 505px;
+    color:#ffaa00;
+}
+.img{
+    min-height: 79vh;
+    background-image: url("image-2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 220px;
+    padding: 32px 16px;
+    flex-wrap: wrap;
+}
+.img-1{
+    padding: 10px;
+    background: linear-gradient(127deg, #ffaa00, #ffd500, #ffffff, #ffd500, #ffaa00);
+    border: 0;
+    border-radius: 50%;
+    height: 320px;
+    box-shadow: 0 0 20px hwb(40 0% 0%);
+    max-width: 90vw;
+
+}
+.img-2{
+    font-family: 'Hi';
+    color:#ffffff;
+    font-size: clamp(28px, 6vw, 72px);
+    margin: 0;
+    text-shadow:
+        0 0 10px #808080,
+        0 0 15px #808080,
+        0 0 20px #808080;
+    
+}
+.lfti{
+    margin: 0;
+    padding: 0;
+    font-size: 25px;
+    color:#ffffff;
+    display: flex;
+    justify-content: center;    
+    background-color:#000000;
+}
+
+.lfti-1{
+    margin: 0;
+    padding: 24px 16px;
+    color:#ffffff;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    flex-wrap: wrap;
+}
+.lfti-2{
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    margin: 0;
+    font-size: 25px;
+}
+.img-3{
+    margin-top: 16px;
+    margin-left: 0;
+    border: 0;
+    border-radius: 5%;
+    height: auto;
+    max-height: 532px;
+   /* width: min(100%, 480px); */
+}
+.text-2{
+    color:#ffd500;
+}
+.Work{
+    margin: 0;
+    font-size: 25px;
+    background-color: #000000;
+
+}
+.Work-3{
+    height: 200px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    color:#ffffff;
+    margin: 0;
+    padding: 0;
+
+}
+
+.Contact{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.Contact-16{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.Contact-9{
+    margin-left: 350px;
+    display: flex;
+    align-items: center;
+}
+.Contact-7{
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+}
+.Contact-6{
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+}
+.Contact-5{
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+
+}
+.Contact-1{
+    margin-left: 20px;
+}
+.Contact-3{
+    display: flex;
+    height: 30px;
+}
+#topBtn {
+  display: none; 
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  padding: 12px 18px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+#topBtn:hover {
+  background-color: #555;
+}
+
+/* Images responsive by default */
+img { max-width: 100%; height: auto; }
+
+/* Fine-tuned media queries for typical breakpoints */
+@media (max-width: 1024px) {
+  .top { padding: 8px 12px; }
+  .name { font-size: 18px; }
+  .img-1 { height: 280px; }
+}
+
+@media (max-width: 768px) {
+  .top { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .menu-toggle { display: inline-block; }
+  .top-2 { width: 100%; flex-wrap: wrap; display: none; flex-direction: column; gap: 8px; }
+  .top-2.open { display: flex; }
+  .name-5 { height: 48px; }
+  .img { padding: 24px 12px; gap: 20px; }
+  .img-1 { height: 240px; }
+  .lfti-2 { font-size: 20px; text-align: left; }
+}
+
+@media (max-width: 480px) {
+  .top-2 { flex-direction: column; align-items: stretch; gap: 8px; }
+  .name { font-size: 18px; }
+  .img-1 { height: 200px; }
+  .lfti-2 { font-size: 18px; }
+}

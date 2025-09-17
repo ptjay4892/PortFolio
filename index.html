@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+        <link class="ico" rel="icon" type="image/jpeg"  href="0101.jpg">
+    <title>Thanawat</title>
+</head>
+<body>
+    <div id="Home" class="top">
+            <img src="0101.png" class="name-5">
+                <h1  class="name-6">PortFolio</h1>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+            ☰
+        </button>
+        <div class="top-2" id="primary-nav">
+            <a href="#Home" class="name">Home</a>
+            <a href="#About" class="name">About</a>
+            <a href="#Work" class="name">Work</a>
+            <a href="#Contact" class="name">Contact</a>
+        </div>
+    </div>
+    <div class="img">
+        <img class="img-1" src="jpg-1.jpg">
+        <h2 class="img-2">Hi, I'am<br> Thanawat</h2>
+       
+    </div>
+    <div class="lfti">
+        <div class="lfti-3"></div>
+        <h2 id="About" class="About">About</h2>
+    </div>
+        <div class="lfti-1">
+            <img class="img-3" src="jpg-3.jpg">
+            <div class="lfti-2">
+                <p><span class="text">Name :</span><span class="text-2"> Thanawat Rewpadongpan</span></p>
+                <p><span class="text">NickName :</span><span class="text-2"> Play</span></p>
+                <!--<p><span class="text">Tel :</span><span class="text-2"> +66 62-501-6582</span></p>-->
+                <p><span class="text">Age/Birthday :</span><span class="text-2"> 20 Year / 5 July 2005</span></p>
+                <p><span class="text">Nationality :</span><span class="text-2"> Thai</span></p>
+                <p><span class="text">Address :</span><span class="text-2"> Lopburi Thai</span></p>
+            </div>
+        </div>
+    </div>
+        <div class="Work">
+                <h2 id="Work" class="Work-3">Work</h2>
+               <!-- <iframe width="80%" class="Work-5" src="mp.mp4?controls=0"></iframe> -->
+                <img src="web.jpg" alt="ไม่โหลด">
+        </div>
+    <div id="Contact" class="Contact">
+        <div class="Contact-6">
+            <img class="Contact-3" src="Email.png"> 
+            <p class="Contact-1">E-mail : playiohgoi@gmail.com</p>
+        </div>
+        <div class="Contact-5"> 
+            <img class="Contact-3" src="tel.png"> 
+            <p class="Contact-1">Tel : +66 62-501-6582</p>
+        </div>
+        <div class="Contact-7"> 
+            <img class="Contact-3" src="line.png"> 
+            <p class="Contact-1">Line : +66 62-501-6582</p>
+        </div>
+        <div class="Contact-9"> 
+            <p class="Contact-16">PortFolio</p>
+        </div>
+    </div>
+
+<button id="topBtn">⬆️</button>
+<script>
+  let topBtn = document.getElementById("topBtn");
+  window.onscroll = function() {
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      topBtn.style.display = "block";
+    } else {
+      topBtn.style.display = "none";
+    }
+  };
+  topBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+  <script>
+    (function(){
+      const btn = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.top-2');
+      if (btn && nav) {
+        btn.addEventListener('click', function(){
+          const isOpen = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
